@@ -1,0 +1,137 @@
+Thank you for joining the Stratis nTumbleBit testing. As i said, i will give away 19 KVM's with software pre-installed so each of you can test this important piece of software.
+
+All you need to do is give me your public SSH key (id_rsa.pub) so i can add it to the server. So i can shut down access to the server for unwanted people. Also you can login to the server without needing a password.
+
+For windows please check https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows
+
+And for mac/linux please check https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2
+
+All you need to do are some simple things, but it would be great to share EVERYTHING strange in the channel. Nicolas and I will always be there (specially me). 
+
+After you have send me your SSH key i will give you the IP of your server. You can login to the server as follows:
+
+```
+sssh stratis@94.102.63.XX
+```
+
+Where XX is of course the last octet of the IP.
+
+We work with "screen" on this server. This means you can execute a command and shut down your computer when you are done. If we didn't use screen and you shut down your terminal, the command also shuts down and it stops the process and that is not what we want.
+
+Let me first explain the structure of the server. The software can be found in the following directory:
+
+```
+/home/stratis/NTumbleBit
+```
+
+When you access the server you will land automatically in the directory
+
+```
+/home/stratis/
+```
+
+The Stratis folder is the home folder of user Stratis which you logged in with. So to access the folder NTumbleBit you do the following
+
+```
+cd NTumbleBit
+```
+
+You can check in which directory you are with the following command:
+
+```
+pwd
+```
+
+It results in this:
+
+```
+stratis@TBclient1:~/NTumbleBit$ pwd
+/home/stratis/NTumbleBit
+```
+
+Ok, so now we are in our working directory. Here is where all our magic begins.
+
+# Updating the nTumbleBit software
+
+Sometimes Nicolas will tell us to update the software. This means that he has pushed some changes to the repository of nTumbleBit. To update the software we need to do some steps which are very easy to do. So be sure you are in the NTumbleBit directory (and nowhere else, otherwise it won't work) and do the following:
+
+```
+git pull
+dotnet restore
+```
+
+This will pull all changes and with the last command it will build the software to the latest modifications.
+
+# Using screen
+
+As said before, we are using screen for doing our testing. Screen is a neat tool to simulate more desktops in a command line interface. Also you can easily close this screen and let the command run in the background. If we didn't used this and we would logoff from the server the command would also shut down which we don't want.
+
+Let us first create a new screen desktop
+
+```
+screen -S client
+```
+
+I name this client, because we are working with the TumbleBit client. As you perhaps may have noticed, a new screen in your existing screen opened up. Now do the following
+
+```
+CTRL A + S
+```
+
+You may have noticed that you have returned into your old screen, but in the background your freshly made screen is still running. You can do the following to check that
+
+```
+screen -ls
+```
+
+and you should see something like this
+
+```
+stratis@TBclient1:~/NTumbleBit$ screen -ls
+There is a screen on:
+	986.client	(08/13/2017 04:38:56 PM)	(Attached)
+1 Socket in /var/run/screen/S-stratis.
+```
+
+This means a screen is running in the background and later on this screen will run your nTumbleBit client. It is safe now to log off your server, because in the mean time this screen will be still running.
+
+You can easily connect to that screen by doing the following
+
+```
+screen -r client
+```
+
+And you will pop into the screen "client". Very easy. Play with this for a while until you are familiar with it. If done we can finally start out TumbleBit client.
+
+# Installing Copay on your mobile
+
+Download the Copay app from the [iOS App Store](https://itunes.apple.com/us/app/copay-bitcoin-wallet/id951330296?mt=8) or [Google Play Store](https://play.google.com/store/apps/details?id=com.bitpay.copay). Copay is also available for [home pc's](https://github.com/bitpay/copay/releases/tag/3.6.2). Go through the whole setup process and when it is done do the following:
+
+1. Click the plus sign on the top right
+2. Click "New personal wallet"
+3. Give it a name and click "Show advanced options"
+4. Turn on "Testnet" and click "Create new wallet"
+5. Click "Settings"
+6. Select your newly made wallet and click "More options" down under
+7. Click "Wallet information" and scroll to down under
+8. Copy the Extended Public Key and mail it to yourself.
+
+# Starting the TumbleBit client
+
+We need to change the "outputwallet.extpubkey" with the Extended Public Key you just mailed to yourself. So do the following:
+
+```
+vi /home/stratis/.ntumblebit/TestNet/client.config
+```
+
+Go to the line "outputwallet.extpubkey" and change the tpub address to the tpub address you have. If you are using Copay as i have instructed be sure the line under the "outputwallet.extpubkey" is the same as:
+
+```
+outputwallet.keypath=0
+```
+
+Also ask me if the "tumbler.server" is still ok. If so, then save this file with
+
+```
+:wq
+```
