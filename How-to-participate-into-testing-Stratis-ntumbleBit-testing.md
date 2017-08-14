@@ -196,3 +196,16 @@ You will see the balance of your Bitcoin wallet. If this is almost empty, you ha
 * You will see the balance on top.
 
 This is also the way to check if the coins are landing into your output wallet after they were tumbled. When you started your client for the first time it can take a day before you see something. But please, check this often and if you don't see any balance, please contact me.
+
+When you want to send the coins back to your wallet on the client, you have to do the following on the client
+
+```
+bitcoin-cli getaccountaddress ""
+```
+
+You will see the BTC address of the Bitcoin wallet. What you can do is create a new contact in Copay and connect this address to it. Then you can do the following to send the coins back with Copay
+
+* Click on Send
+* Click on the contact you have just created
+* Click on the 3 dots in the top right (i'm on iOS, i dont know if Android is the same) and click on "Send max amount"
+* Click on your wallet and send the coins.
