@@ -171,3 +171,28 @@ en then do this
 dotnet run -testnet
 ```
 When everything went ok it connects to the TumbleBit server and the whole process is starting. 
+
+# What do I need to do?
+
+Why am I asking for more testers? Because i got crazy of following 20 wallets and if the coins were landing into it. Also updating TumbleBit seems easy, but it is annoying work if you have to deal with 20 clients.
+
+There are a few things you need to inspect. When you use screen and you are running the client, you will get some output on the screen. For now this is the only information you will see, but i have asked Nicolas to let the client build log files which you can send if there are troubles. But until then, we must depend on the output of the screen. So, please check a few times a day and read the output. If everything is the same color, it should be fine, but sometimes you will see a red error. We would like to know these kind of errors.
+
+Ok, now some tips. To check the balance of your Bitcoin wallet on the server please do this
+
+```
+bitcoin-cli getinfo
+```
+
+You will see the balance of your Bitcoin wallet. If this is almost empty, you have to send the coins back which were landed into your Copay wallet. You check the balance of your Copay wallet as follows
+
+* Open up Copay on your mobile
+* Go to settings
+* Scroll down until you see your wallet and click on it
+* Scroll down and click on "More Options"
+* Click on "Wallet Addresses"
+* Click on "Scan addresses for funds"
+* Wait at least one minute. It takes some time to scan all addresses
+* You will see the balance on top.
+
+This is also the way to check if the coins are landing into your output wallet after they were tumbled. When you started your client for the first time it can take a day before you see something. But please, check this often and if you don't see any balance, please contact me.
