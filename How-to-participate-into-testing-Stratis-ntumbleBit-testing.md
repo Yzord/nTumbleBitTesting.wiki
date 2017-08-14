@@ -208,4 +208,4 @@ You will see the BTC address of the Bitcoin wallet. What you can do is create a 
 * Click on Send
 * Click on the contact you have just created
 * Click on the 3 dots in the top right (i'm on iOS, i dont know if Android is the same) and click on "Send max amount"
-* Click on your wallet and send the coins.
+* Click on your wallet and send the coins back to your server
