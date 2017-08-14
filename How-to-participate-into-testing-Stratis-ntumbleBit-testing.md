@@ -120,6 +120,8 @@ screen -r client
 
 And you will pop into the screen "client". Very easy. Play with this for a while until you are familiar with it. If done we can finally start out TumbleBit client.
 
+**If you want to shut down your computer, be sure you do the "ctrl+ad" command to close the screen. Otherwise it will shutdown the service as well.**
+
 # Installing Copay on your mobile
 
 Download the Copay app from the [iOS App Store](https://itunes.apple.com/us/app/copay-bitcoin-wallet/id951330296?mt=8) or [Google Play Store](https://play.google.com/store/apps/details?id=com.bitpay.copay). Copay is also available for [home pc's](https://github.com/bitpay/copay/releases/tag/3.6.2). Go through the whole setup process and when it is done do the following:
