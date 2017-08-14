@@ -135,7 +135,7 @@ Download the Copay app from the [iOS App Store](https://itunes.apple.com/us/app/
 
 # Starting the TumbleBit client
 
-We need to change the "outputwallet.extpubkey" with the Extended Public Key you just mailed to yourself. So do the following:
+We need to change the "outputwallet.extpubkey" with the Extended Public Key you just mailed to yourself. So do the following: **(PLEASE NOTE: if you have send me the pubkey of Copay i already did this for you!!!)**
 
 ```
 vi /home/stratis/.ntumblebit/TestNet/client.config
