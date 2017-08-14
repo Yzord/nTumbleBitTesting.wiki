@@ -92,7 +92,7 @@ screen -S client
 I name this client, because we are working with the TumbleBit client. As you perhaps may have noticed, a new screen in your existing screen opened up. Now do the following
 
 ```
-CTRL A + S
+CTRL+AD
 ```
 
 You may have noticed that you have returned into your old screen, but in the background your freshly made screen is still running. You can do the following to check that
