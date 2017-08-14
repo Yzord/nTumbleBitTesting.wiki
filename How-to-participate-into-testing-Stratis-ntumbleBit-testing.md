@@ -136,21 +136,21 @@ Also ask me if the "tumbler.server" is still ok. If so, then save this file with
 :wq
 ```
 
-Open een screen met
+Open a screen with
 
 ```
 screen -S client
 ```
 
-Ga nu naar de TumbleBit client folder
+Go to the TumbleBit client folder
 
 ```
 cd ~/NTumbleBit/NTumbleBit.ClassicTumbler.Client.CLI
 ```
 
-en doe
+en then do this
 
 ```
 dotnet run -testnet
 ```
-Als alles goed gaat connect hij nu met de TumbleBit server en begint het hele process. 
+When everything went ok it connects to the TumbleBit server and the whole process is starting. 
