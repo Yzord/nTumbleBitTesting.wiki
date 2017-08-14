@@ -172,6 +172,12 @@ dotnet run -testnet
 ```
 When everything went ok it connects to the TumbleBit server and the whole process is starting. 
 
+If you need to stop the client for whatever reason (updating the software for instance you can do:
+
+```
+CTRL + C
+```
+
 # What do I need to do?
 
 Why am I asking for more testers? Because i got crazy of following 20 wallets and if the coins were landing into it. Also updating TumbleBit seems easy, but it is annoying work if you have to deal with 20 clients.
