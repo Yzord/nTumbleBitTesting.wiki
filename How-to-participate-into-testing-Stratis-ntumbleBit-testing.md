@@ -2,7 +2,7 @@ Thank you for joining the Stratis nTumbleBit testing. As i said, i will give awa
 
 All you need to do is give me your public SSH key (id_rsa.pub) so i can add it to the server. So i can shut down access to the server for unwanted people. Also you can login to the server without needing a password.
 
-For windows please do this
+For windows please do this (made by Sigma)
 
 ```
 How to generate keys in Windows with Putty
@@ -12,13 +12,13 @@ Step 3: Make sure the type of key to generate is set to RSA (NOT SSH-1 (RSA))
 Step 4: Click generate and start moving your mouse
 Step 5: Enter a password, you will need this later.
 Step 6: Save the public and the private key in a location that only you can access. Make sure to save the private key as a *.ppk file
-Step 7: Click Conversions and select Export OpenSSH key and save it as a *.txt file
-Step 8: Send the public file from step 7 to @badass.sx in a DM
+Step 7: Select the text from the textbox (rightclick, select all and copy) and save it in a *.txt file.
+Step 8: Send the public key from step 7 to @badass.sx in a DM
 Step 9: Open the putty client
 Step 10: Enter the IP address that you got from badass
 Step 11: In the left column, under Connection --> SSH --> Auth, import the *.ppk from step 6
 Step 12: Under Connection --> Data use the username that @badass gave you as auto-login username
-You can now save all these settings under Session and connect to the server.
+You can now save all these settings under Session and connect to the server. Use the password you created in step 5.
 ```
 
 And for mac/linux please check https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2
